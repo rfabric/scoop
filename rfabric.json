@@ -1,19 +1,19 @@
 {
-    "version": "0.1.39",
+    "version": "0.1.40",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/rfabric/cli/releases/download/v0.1.39/rfabric_0.1.39_windows_amd64.zip",
+            "url": "https://github.com/rfabric/cli/releases/download/v0.1.40/rfabric_0.1.40_windows_amd64.zip",
             "bin": [
                 "rfabric.exe"
             ],
-            "hash": "5ff71b8706f5db819ed1f45ac11b384886b4dbb8a84cfe06de1a53a7c85a11c8"
+            "hash": "40ec85e9e03d4c97ac88dd6118d3d530df76071c8337155348237c795a9ef31b"
         },
         "arm64": {
-            "url": "https://github.com/rfabric/cli/releases/download/v0.1.39/rfabric_0.1.39_windows_arm64.zip",
+            "url": "https://github.com/rfabric/cli/releases/download/v0.1.40/rfabric_0.1.40_windows_arm64.zip",
             "bin": [
                 "rfabric.exe"
             ],
-            "hash": "e024b49cfb9547120ceb93b7b8d3bdd4058f52541b3f7c40488604170df8bb54"
+            "hash": "977e8182fd5e3bcb5e4b9d3f256cd3d680a4fb4bf20d379728759d18a4f3a40e"
         }
     },
     "homepage": "https://rfabric.io",
